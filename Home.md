@@ -1,6 +1,6 @@
 **Welcome to the to-do-app wiki!**
 
-_This To-do App offers a clean and interactive U and also it is a fast webapp!_
+_This To-do App offers a clean and interactive UI and also it is a fast webapp!_
 
 The use of this app is simple:
 - You can add a todo by simply typing in the blank space.
