@@ -1,5 +1,9 @@
 **Welcome to the to-do-app wiki!**
 
+
+***
+
+
 _This To-do App offers a clean and interactive UI and also it is a fast webapp!_
 
 ![Interface](https://github.com/dkapexhiu/to-do-app/blob/master/doc/interface.png)
@@ -17,4 +21,4 @@ I would like also to share with you the performance of this app:
 
 And also a comparising document between this app and it's competitor:
 
-`<a href="https://github.com/dkapexhiu/to-do-app/blob/master/doc/Audit%20Performance%20Document.docx">Audit Performance Document</a>`
+https://github.com/dkapexhiu/to-do-app/blob/master/doc/Audit%20Performance%20Document.docx
