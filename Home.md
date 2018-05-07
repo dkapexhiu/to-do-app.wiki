@@ -18,7 +18,3 @@ The use of this app is simple:
 I would like also to share with you the performance of this app:
 
 ![todo-perf](https://github.com/dkapexhiu/to-do-app/blob/master/doc/todos.png)
-
-And also a comparising document between this app and it's competitor:
-
-https://github.com/dkapexhiu/to-do-app/blob/master/doc/Audit%20Performance%20Document.docx
